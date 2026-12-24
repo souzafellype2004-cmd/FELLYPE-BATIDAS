@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b087f">
+  <meta name="description" content="Batidas do Fellype: batidas de morango e maracujá por R$ 15,00 e açaí por R$ 20,00. Peça pelo WhatsApp!">
+  <title>Batidas do Fellype | Peça pelo WhatsApp</title>
+  <link rel="icon" href="assets/divulgacao.jpg" type="image/jpeg">
+  <style>
+    :root{--roxo:#5b087f;--roxo-escuro:#310044;--amarelo:#ffd21a;--rosa:#fff7fc;--texto:#2d1734;--verde:#18ad5a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--texto);background:#fff}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+    header{background:radial-gradient(circle at 85% 15%,#8b2bad 0,transparent 30%),linear-gradient(135deg,var(--roxo-escuro),var(--roxo));color:#fff;overflow:hidden}
+    nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{font-weight:1000;font-size:25px;line-height:.92;letter-spacing:-1px}.logo span{display:block;color:var(--amarelo);font-size:17px;letter-spacing:1px;margin-top:6px}
+    .nav-button{background:var(--amarelo);color:var(--roxo-escuro);font-weight:900;padding:12px 18px;border-radius:30px}
+    .hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:44px;padding:52px 0 76px}
+    .eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#ffe36a;font-weight:900}
+    h1{font-size:clamp(42px,6vw,68px);line-height:.98;letter-spacing:-3px;margin:14px 0 18px}
+    h1 em{font-style:normal;color:var(--amarelo)}.hero p{font-size:18px;line-height:1.65;color:#f3e6f8;max-width:520px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.button{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:30px;font-weight:900;transition:.2s}
+    .button:hover,.order:hover{transform:translateY(-2px)}.yellow{background:var(--amarelo);color:var(--roxo-escuro)}.outline{border:2px solid #ffffff9c;color:#fff}
+    .hero-photo{width:100%;height:450px;object-fit:cover;object-position:center 52%;border:7px solid #ffffff30;border-radius:30px;box-shadow:0 22px 55px #16002070}
+    section{padding:72px 0}.section-title{text-align:center;max-width:680px;margin:0 auto 36px}.section-title .eyebrow{color:#8d29aa}
+    h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.4px;color:var(--roxo-escuro);margin:9px 0}
+    .section-title p{color:#77677d;line-height:1.6;margin:0}
+    .products{background:var(--rosa)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .card{background:#fff;border:1px solid #efdfF4;border-radius:24px;overflow:hidden;box-shadow:0 12px 35px #4c12600d;display:flex;flex-direction:column}
+    .card img{width:100%;height:310px;object-fit:cover;object-position:center 50%;display:block}
+    .card-body{padding:21px;display:flex;flex-direction:column;flex:1}.card h3{font-size:23px;color:var(--roxo-escuro);margin:0 0 8px}
+    .card p{color:#786b7c;line-height:1.5;margin:0 0 18px;flex:1}.card-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .price{font-size:25px;font-weight:1000;color:var(--roxo)}.order{background:var(--verde);color:#fff;padding:11px 15px;border-radius:24px;font-weight:900;white-space:nowrap;transition:.2s}
+    .promo{background:linear-gradient(135deg,#470064,#7b159e);color:white;text-align:center}.promo h2{color:#fff}.promo p{color:#f1dff8;font-size:17px;margin-bottom:24px}
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{text-align:center;padding:25px 18px;border-radius:20px;background:#fff8fc;border:1px solid #f0e3f4}
+    .step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--amarelo);color:var(--roxo-escuro);font-size:21px;margin:0 auto 13px}
+    .step h3{color:var(--roxo-escuro);margin:0 0 8px}.step p{color:#786b7c;line-height:1.5;margin:0;font-size:14px}
+    footer{background:#260034;color:white;text-align:center;padding:34px 0}footer p{color:#d8c4df;font-size:13px;margin:12px 0 0}
+    .whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:5;background:var(--verde);color:#fff;padding:14px 18px;border-radius:30px;font-weight:950;box-shadow:0 8px 25px #002b1650}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:40px 0 58px;gap:30px}.hero-photo{height:390px;max-width:470px}.cards{grid-template-columns:1fr;max-width:460px;margin:auto}.card img{height:380px}.how{grid-template-columns:1fr;max-width:460px;margin:auto}}
+    @media(max-width:430px){nav{height:72px}.logo{font-size:21px}.logo span{font-size:15px}.nav-button{font-size:12px;padding:10px 12px}h1{letter-spacing:-2px}.hero p{font-size:16px}.hero-photo{height:340px}.card img{height:340px}.actions .button{width:100%}.whatsapp-float{right:12px;bottom:12px;font-size:14px}}
+  </style>
+</head>
+<body>
+<header id="inicio">
+  <div class="container">
+    <nav>
+      <a class="logo" href="#inicio" aria-label="Batidas do Fellype - início">Batidas<span>do Fellype</span></a>
+      <a class="nav-button" href="https://wa.me/5573982128239?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido!" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Feitas para surpreender</div>
+        <h1>Um gole de <em>felicidade!</em></h1>
+        <p>Batidas cremosas, saborosas e feitas para deixar seu dia muito mais gostoso. Escolha seu sabor favorito e peça agora!</p>
+        <div class="actions">
+          <a class="button yellow" href="https://wa.me/5573982128239?text=Ol%C3%A1%2C%20vim%20pelo%20site%20Batidas%20do%20Fellype%20e%20quero%20fazer%20um%20pedido!" target="_blank" rel="noopener">Fazer meu pedido</a>
+          <a class="button outline" href="#sabores">Ver sabores</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="assets/divulgacao.jpg" alt="Divulgação das batidas do Fellype">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="products" id="sabores">
+    <div class="container">
+      <div class="section-title">
+        <div class="eyebrow">Escolha o seu favorito</div>
+        <h2>Nossos sabores</h2>
+        <p>Feitos com muito capricho para deixar seu dia mais gostoso.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/morango.jpg" alt="Batida cremosa de morango">
+          <div class="card-body">
+            <h3>🍓 Morango</h3>
+            <p>Batida cremosa de morango, com sabor marcante e irresistível.</p>
+            <div class="card-bottom"><span class="price">R$ 15,00</span><a class="order" href="https://wa.me/5573982128239?text=Ol%C3%A1!%20Quero%20pedir%20uma%20batida%20de%20morango%20por%20R%24%2015%2C00." target="_blank" rel="noopener">Pedir agora</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/maracuja.jpg" alt="Batida cremosa de maracujá">
+          <div class="card-body">
+            <h3>🥭 Maracujá</h3>
+            <p>Batida cremosa de maracujá, com aquele toque especial da fruta.</p>
+            <div class="card-bottom"><span class="price">R$ 15,00</span><a class="order" href="https://wa.me/5573982128239?text=Ol%C3%A1!%20Quero%20pedir%20uma%20batida%20de%20maracuj%C3%A1%20por%20R%24%2015%2C00." target="_blank" rel="noopener">Pedir agora</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/acai.webp" alt="Produto de açaí em garrafa">
+          <div class="card-body">
+            <h3>🍇 Açaí</h3>
+            <p>Açaí cremoso e delicioso para matar a vontade de um sabor especial.</p>
+            <div class="card-bottom"><span class="price">R$ 20,00</span><a class="order" href="https://wa.me/5573982128239?text=Ol%C3%A1!%20Quero%20pedir%20um%20a%C3%A7a%C3%AD%20por%20R%24%2020%2C00." target="_blank" rel="noopener">Pedir agora</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo">
+    <div class="container">
+      <h2>Bateu a vontade? 😋</h2>
+      <p>Chame no WhatsApp e faça seu pedido agora mesmo!</p>
+      <a class="button yellow" href="https://wa.me/5573982128239?text=Ol%C3%A1%2C%20vim%20pelo%20site%20Batidas%20do%20Fellype%20e%20quero%20fazer%20um%20pedido!" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <div class="eyebrow">É rapidinho</div>
+        <h2>Como pedir?</h2>
+        <p>Seu próximo sabor favorito está a poucos passos.</p>
+      </div>
+      <div class="how">
+        <div class="step"><b>1</b><h3>Escolha o sabor</h3><p>Morango ou maracujá por R$ 15,00, ou açaí por R$ 20,00.</p></div>
+        <div class="step"><b>2</b><h3>Chame no WhatsApp</h3><p>Toque em qualquer botão e fale diretamente com a gente.</p></div>
+        <div class="step"><b>3</b><h3>Combine seu pedido</h3><p>Confirme os detalhes do pedido diretamente pelo WhatsApp.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="logo">Batidas<span>do Fellype</span></div>
+    <p>Morango · R$ 15,00 | Maracujá · R$ 15,00 | Açaí · R$ 20,00</p>
+    <p>WhatsApp: (73) 98212-8239</p>
+    <p>© 2026 Batidas do Fellype. Todos os direitos reservados.</p>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/5573982128239?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido!" target="_blank" rel="noopener" aria-label="Fazer pedido pelo WhatsApp">WhatsApp ↗</a>
+</body>
+</html>
